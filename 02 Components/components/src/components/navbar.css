@@ -1,0 +1,36 @@
+.navbar{
+    background-color: rgb(2, 192, 2);
+    height: 60px;
+    width: 100vw;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar .left-nav{
+    border: 2px dotted red;
+    display: flex;
+    align-items: center;
+    margin: 0 40px;
+    padding: 0 30px;
+    font-weight: bold;
+    font-family: sans-serif;
+    color: white;
+}
+
+.navbar .right-nav{
+    border: 2px dotted red;
+    display: flex;
+    margin: 0 160px;
+}
+
+.right-nav ul{
+    display: flex;
+    align-items: center;
+    margin: 0 20px;
+    list-style: none;
+}
+
+.right-nav ul li{
+    margin: 0 5px;
+}
